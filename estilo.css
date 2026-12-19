@@ -1,1 +1,13 @@
-body{font-family:sans-serif;background:#111;color:#fff;text-align:center;padding:20px}h1{color:#ff7ac6}li{list-style:none;background:#222;margin:10px;padding:15px;border-radius:12px}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,Arial,sans-serif;background:#12051f;color:#fff}
+.topo{min-height:92svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:32px 18px;background:radial-gradient(circle at 50% 20%,#5b21b6,transparent 55%),linear-gradient(160deg,#1e0533,#3b0764 55%,#831843)}
+.selo{letter-spacing:.22em;font-weight:800;font-size:.8rem;background:#fff;color:#581c87;padding:8px 16px;border-radius:999px}
+.nome{margin:18px 0 8px;font-size:clamp(4.2rem,18vw,10rem);line-height:.88;font-weight:1000;letter-spacing:.02em;background:linear-gradient(90deg,#f00,#ff7f00,#ff0,#0c0,#06f,#90f,#f0f);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 6px 22px #0009)}
+.nome span{letter-spacing:.34em}
+.frase{font-size:clamp(1.2rem,4vw,1.8rem);font-weight:700}
+.botao{margin-top:20px;background:linear-gradient(90deg,#ec4899,#f59e0b);color:#fff;text-decoration:none;font-weight:900;padding:16px 28px;border-radius:999px;font-size:1.1rem;box-shadow:0 10px 30px #0008}
+main{max-width:1000px;margin:auto;padding:36px 18px 60px}h2{font-size:2.4rem;text-align:center}.aviso{text-align:center;opacity:.85}
+.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-top:26px}
+.card{background:#fff;color:#24102f;border-radius:24px;padding:28px 20px;text-align:center;box-shadow:0 12px 30px #0006}
+.icone{font-size:4rem}.card h3{font-size:1.5rem;margin:12px 0 6px}.card strong{color:#be185d;text-transform:uppercase;letter-spacing:.12em}
+footer{text-align:center;padding:28px;background:#0006}
+@media(prefers-reduced-motion:no-preference){.nome{animation:brilho 4s linear infinite;background-size:200% 100%}@keyframes brilho{to{background-position:200% 0}}}
